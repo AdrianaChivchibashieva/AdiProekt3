@@ -1,0 +1,78 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\1212-11\\Desktop\\Adriana9A\\AdiProekt3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{42A839DF-478F-4A35-BF89-3312D0CD1C99}|Zad3\\Zad3.csproj|c:\\users\\1212-11\\desktop\\adriana9a\\adiproekt3\\zad3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42A839DF-478F-4A35-BF89-3312D0CD1C99}|Zad3\\Zad3.csproj|solutionrelative:zad3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0B102A8-33D7-48EE-B9E7-189B68DF6393}|Zad2\\Zad2.csproj|c:\\users\\1212-11\\desktop\\adriana9a\\adiproekt3\\zad2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0B102A8-33D7-48EE-B9E7-189B68DF6393}|Zad2\\Zad2.csproj|solutionrelative:zad2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F74BB15A-91E2-49E7-A8D1-E1178C000E7A}|Zad1\\Zad1.csproj|c:\\users\\1212-11\\desktop\\adriana9a\\adiproekt3\\zad1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F74BB15A-91E2-49E7-A8D1-E1178C000E7A}|Zad1\\Zad1.csproj|solutionrelative:zad1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 285,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\1212-11\\Desktop\\Adriana9A\\AdiProekt3\\Zad3\\Program.cs",
+              "RelativeDocumentMoniker": "Zad3\\Program.cs",
+              "ToolTip": "C:\\Users\\1212-11\\Desktop\\Adriana9A\\AdiProekt3\\Zad3\\Program.cs",
+              "RelativeToolTip": "Zad3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T05:44:18.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\1212-11\\Desktop\\Adriana9A\\AdiProekt3\\Zad2\\Program.cs",
+              "RelativeDocumentMoniker": "Zad2\\Program.cs",
+              "ToolTip": "C:\\Users\\1212-11\\Desktop\\Adriana9A\\AdiProekt3\\Zad2\\Program.cs",
+              "RelativeToolTip": "Zad2\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACMAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T05:41:46.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\1212-11\\Desktop\\Adriana9A\\AdiProekt3\\Zad1\\Program.cs",
+              "RelativeDocumentMoniker": "Zad1\\Program.cs",
+              "ToolTip": "C:\\Users\\1212-11\\Desktop\\Adriana9A\\AdiProekt3\\Zad1\\Program.cs",
+              "RelativeToolTip": "Zad1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T05:39:18.453Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
